@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FlashaApiDemo")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a015ee7df13f656d0cd81328345639d270b0fe73")]
 [assembly: System.Reflection.AssemblyProductAttribute("FlashaApiDemo")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FlashaApiDemo")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

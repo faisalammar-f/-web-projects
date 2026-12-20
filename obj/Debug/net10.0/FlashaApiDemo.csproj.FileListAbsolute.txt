@@ -34,3 +34,17 @@ C:\Users\HP\source\repos\FlashaApiDemo\obj\Debug\net10.0\ref\FlashaApiDemo.dll
 C:\Users\HP\source\repos\FlashaApiDemo\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
 C:\Users\HP\source\repos\FlashaApiDemo\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
 C:\Users\HP\source\repos\FlashaApiDemo\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\HP\source\repos\FlashaApiDemo\bin\Debug\net10.0\FlashaApiDemo.staticwebassets.runtime.json
+C:\Users\HP\source\repos\FlashaApiDemo\bin\Debug\net10.0\FlashaApiDemo.runtimeconfig.dev.json
+C:\Users\HP\source\repos\FlashaApiDemo\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.lib.module.js
+C:\Users\HP\source\repos\FlashaApiDemo\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.js
+C:\Users\HP\source\repos\FlashaApiDemo\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.Config.js
+C:\Users\HP\source\repos\FlashaApiDemo\obj\Debug\net10.0\HotReload\browser-tools-key.public.json
+C:\Users\HP\source\repos\FlashaApiDemo\obj\Debug\net10.0\HotReload\browser-tools-key.private.json
+C:\Users\HP\source\repos\FlashaApiDemo\obj\Debug\net10.0\FlashaApiDemo.sourcelink.json
+C:\Users\HP\source\repos\FlashaApiDemo\obj\Debug\net10.0\jsmodules\jsmodules.build.manifest.json
+C:\Users\HP\source\repos\FlashaApiDemo\obj\Debug\net10.0\scopedcss\scopedcss.cache
+C:\Users\HP\source\repos\FlashaApiDemo\obj\Debug\net10.0\compressed\vrrdu4iqsi-{0}-rjdcloqhyr-rjdcloqhyr.gz
+C:\Users\HP\source\repos\FlashaApiDemo\obj\Debug\net10.0\compressed\94xrfl8iib-{0}-5z4og00dlr-5z4og00dlr.gz
+C:\Users\HP\source\repos\FlashaApiDemo\obj\Debug\net10.0\compressed\xstn83hwzd-{0}-j1ysqm8v3j-j1ysqm8v3j.gz
+C:\Users\HP\source\repos\FlashaApiDemo\obj\Debug\net10.0\compressed\bxyl7vl4yo-{0}-s4lgjzma9z-s4lgjzma9z.gz

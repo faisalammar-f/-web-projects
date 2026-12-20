@@ -1,51 +1,54 @@
 using Microsoft.AspNetCore.Mvc;
 using FlashaApiDemo;
+using Courseservice;
+using CourseInterface;
 namespace MyApi.controller
 {
-    [Route("api/[Controller]")]
+    [Route("api/courses")]
         [ApiController]
     public class CourseController : ControllerBase
     {
-        List<Course>courses=new List<Course>()
-        {
-            new Course
+        private readonly ICourseService _courseService;
+
+    public CourseController(ICourseService courseService)
+    {
+        _courseService = courseService;
+    }
+
+    [HttpGet]
+    public IActionResult GetAll()
+    {
+        return Ok(_courseService.GetAll());
+    }
+
+    [HttpGet("{id:int}")]
+    public IActionResult GetCourse(int id)
+    {
+        var course = _courseService.GetCourse(id);
+
+        if (course == null)
+            return NotFound();
+
+        return Ok(course);
+    }
+     [HttpPost]
+    public IActionResult AddCourse([FromBody]Course course)
+    {
+        if (!ModelState.IsValid)
             {
-                Coursename="C++",
-                DurationHours=60,
-                Id=5,
-            },
-            new Course
-            {
-                Coursename="Java",
-                DurationHours=90,
-                Id=20,
-            },
-            new Course
-            {
-                Coursename="C#",
-                DurationHours=120,
-                Id=12,
-            } 
-        };
-        [HttpGet]
-        public List<Course> GetAll()
-        {
-            return courses;
-        }
-        [HttpGet("GETCOURSE")]
-        public Course? GetCourse(int id)
-        {
-            Course? course = courses.FirstOrDefault(c => c.Id == id);
-            
-            return course;
-            
-        }
-        [HttpPost]
-        public IActionResult AddCourse([FromBody]Course course)
-        {
-            courses.Add(course);
-            return StatusCode(201,course);
-        }
+                return BadRequest(ModelState);
+            }
+
+            _courseService.AddCourse(course);
+
+            return CreatedAtAction(
+                nameof(GetCourse),
+                new { id = course.Id },
+                course
+            );
+    }
+     
+   
 
     }
 }
