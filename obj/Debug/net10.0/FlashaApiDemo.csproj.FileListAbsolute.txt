@@ -48,3 +48,4 @@ C:\Users\HP\source\repos\FlashaApiDemo\obj\Debug\net10.0\compressed\vrrdu4iqsi-{
 C:\Users\HP\source\repos\FlashaApiDemo\obj\Debug\net10.0\compressed\94xrfl8iib-{0}-5z4og00dlr-5z4og00dlr.gz
 C:\Users\HP\source\repos\FlashaApiDemo\obj\Debug\net10.0\compressed\xstn83hwzd-{0}-j1ysqm8v3j-j1ysqm8v3j.gz
 C:\Users\HP\source\repos\FlashaApiDemo\obj\Debug\net10.0\compressed\bxyl7vl4yo-{0}-s4lgjzma9z-s4lgjzma9z.gz
+C:\Users\HP\source\repos\FlashaApiDemo\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
