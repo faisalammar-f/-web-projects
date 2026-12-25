@@ -9,6 +9,8 @@ namespace FlashaApiDemo.Data
         [Required]
         [MaxLength(200)]
         public string Coursename { get; set; }
+        [Required]
+        [Range(1,int.MaxValue)]
         public int DurationHours { get; set; }
     }
 }
